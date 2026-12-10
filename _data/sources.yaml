@@ -1,3 +1,9 @@
+- id: doi:10.1093/nar/gkag1132
+  image: images/ecod_2027.jpeg
+  buttons:
+    - type: website
+      link: http://prodata.swmed.edu/ecod/
+  
 - id: doi:10.1007/s10822-026-00936-w
   image: images/PPAR.png
 
