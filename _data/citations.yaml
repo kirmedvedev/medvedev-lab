@@ -1,5 +1,24 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.1093/nar/gkag1132
+  title: 'ECOD in 2027: a modernized interface and an updated classification of protein
+    domains'
+  authors:
+  - R Dustin Schaeffer
+  - Barsha Roy
+  - Rui Guo
+  - Qian Cong
+  - Kirill E Medvedev
+  - "Nick\_V Grishin"
+  publisher: Nucleic Acids Research
+  date: '2026-11-06'
+  link: https://doi.org/hcw23d
+  image: images/ecod_2027.jpeg
+  buttons:
+  - type: website
+    link: http://prodata.swmed.edu/ecod/
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1007/s10822-026-00936-w
   title: 'Stable simulations do not guarantee functional engagement: a case study
     of off-target prediction for Seladelpar and Zanamivir'
